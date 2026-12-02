@@ -1,0 +1,413 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EA82A7E3F9BE594D32FFE19B /* BasicWorkoutApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FD2D9C0C3BB7EBA8F27AAA0 /* BasicWorkoutApp.swift */; };
+		53C6388229B83942951F09F1 /* ExerciseInstructions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DDBCE8FAE89BDCE768071FC /* ExerciseInstructions.swift */; };
+		C70E7F8CDB779FF53270D40F /* ExerciseRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A9B3D4DF118CED2F5E05946 /* ExerciseRow.swift */; };
+		E6A745978513CB1CACD20391 /* FigureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8063B429A18885F86245C26B /* FigureView.swift */; };
+		D5D85842FE0180AFED8797DC /* NumberStepper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 399F14069A484EEBB73717B3 /* NumberStepper.swift */; };
+		45FCE04E337C5903D76F9094 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 752C1B3E7DB58C1CEF0D8685 /* Theme.swift */; };
+		A07D284735CE8C1501120D47 /* VideoList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 887367A048ADF30D75562310 /* VideoList.swift */; };
+		3212B32448410CD63A62A7AB /* YouTubePlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 866B6C9F57E2D7F0748D3FAE /* YouTubePlayer.swift */; };
+		87CC1B1E133EB57AC4D7A8FD /* DateFormatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BE6B940B5A3F21D40A94056 /* DateFormatters.swift */; };
+		16DF7D56DF65874C0F7F0D43 /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2184C96FAA3D7141EA21141 /* Library.swift */; };
+		561E436AA6F4D769B49A6868 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = E164742427BF2C14CADB96D7 /* Models.swift */; };
+		BFBFD9E2EB87D92383B331E2 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA4E5CBAD5A6745E15E9F21B /* AppStore.swift */; };
+		7A106DF20BAE19D39D2474BB /* CalendarExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 908BAB6FD463A19C535F2CEA /* CalendarExport.swift */; };
+		3EA6BD5663886E205591035F /* Feedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = A211908136BDEA516ADDD7F1 /* Feedback.swift */; };
+		AEC9AAA3EFA8C343246AAC37 /* Notifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14C2DE61CFD7AB105A9CA791 /* Notifier.swift */; };
+		A8AA234BF25DC98D506FBBC0 /* TimerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1722E9A1190C62F0D7695A35 /* TimerEngine.swift */; };
+		AEF163FD17636201E5974703 /* GroupsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C105E5C6FF62AAA09EC08330 /* GroupsView.swift */; };
+		6B95AF94F1FEB15C08F66D6D /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70DD957AA03EFC4486CA2186 /* LibraryView.swift */; };
+		7E7B8CE083807B7CCEA5204A /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F062606943F99910038A8168 /* PlayerView.swift */; };
+		917B0C4F801978A6E70CE0A5 /* RoutinesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C728ED3FCA4A95A49D3E6EC4 /* RoutinesView.swift */; };
+		33070EC4E0783A06AC47FDDA /* ScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BB13C7BDC5ECBEEBBA50CE9 /* ScheduleView.swift */; };
+		2A30D08BF44A0825D3BDCFE6 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A716CAE68384339EC8F4762C /* SettingsView.swift */; };
+		01961FBD668270F980DD32F8 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F7B48DACC5CAC24A55CF937 /* TodayView.swift */; };
+		B8F48144FD2F1BD66083F610 /* library.json in Resources */ = {isa = PBXBuildFile; fileRef = B02F04DD5AF83DD81385C03D /* library.json */; };
+		608689E10CB94AECFDE0C0B7 /* done.wav in Resources */ = {isa = PBXBuildFile; fileRef = 5FB7D5B7B857ED6828BD4D0E /* done.wav */; };
+		8862A8559318185216EC23E0 /* final.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6BEA1963FB798B7A2D1644E6 /* final.wav */; };
+		A6062FEAC078A741D1FA98FD /* finalTick.wav in Resources */ = {isa = PBXBuildFile; fileRef = 06DF8D00DBFC864029F9CBB3 /* finalTick.wav */; };
+		4CAF39502987F0BDD3BD59F8 /* go.wav in Resources */ = {isa = PBXBuildFile; fileRef = B96061D924B14E7F1977CA16 /* go.wav */; };
+		9F55D3CC421F50F58B3D4C76 /* rest.wav in Resources */ = {isa = PBXBuildFile; fileRef = F8FC4263CC4485D82C6F7BCE /* rest.wav */; };
+		8BB0F49BA934F4484E55AA2C /* start.wav in Resources */ = {isa = PBXBuildFile; fileRef = 5BD00DC968E2AE19B8BD0C0B /* start.wav */; };
+		3E4B2D5F887202C38B868B42 /* tick.wav in Resources */ = {isa = PBXBuildFile; fileRef = 40DAB874AA944DC42A0DF07D /* tick.wav */; };
+		338F7BF73D4A3FDD3E14C8B5 /* warn.wav in Resources */ = {isa = PBXBuildFile; fileRef = E9243CCE7D00F64826F543E5 /* warn.wav */; };
+		4C325C46F7570D427A4DEC9E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 42CE4BB90078D442D5AA4FD6 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4FD2D9C0C3BB7EBA8F27AAA0 /* BasicWorkoutApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BasicWorkoutApp.swift; sourceTree = "<group>"; };
+		6DDBCE8FAE89BDCE768071FC /* ExerciseInstructions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseInstructions.swift; sourceTree = "<group>"; };
+		0A9B3D4DF118CED2F5E05946 /* ExerciseRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseRow.swift; sourceTree = "<group>"; };
+		8063B429A18885F86245C26B /* FigureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FigureView.swift; sourceTree = "<group>"; };
+		399F14069A484EEBB73717B3 /* NumberStepper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberStepper.swift; sourceTree = "<group>"; };
+		752C1B3E7DB58C1CEF0D8685 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		887367A048ADF30D75562310 /* VideoList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoList.swift; sourceTree = "<group>"; };
+		866B6C9F57E2D7F0748D3FAE /* YouTubePlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouTubePlayer.swift; sourceTree = "<group>"; };
+		6BE6B940B5A3F21D40A94056 /* DateFormatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatters.swift; sourceTree = "<group>"; };
+		F2184C96FAA3D7141EA21141 /* Library.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Library.swift; sourceTree = "<group>"; };
+		E164742427BF2C14CADB96D7 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		FA4E5CBAD5A6745E15E9F21B /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		908BAB6FD463A19C535F2CEA /* CalendarExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarExport.swift; sourceTree = "<group>"; };
+		A211908136BDEA516ADDD7F1 /* Feedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feedback.swift; sourceTree = "<group>"; };
+		14C2DE61CFD7AB105A9CA791 /* Notifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifier.swift; sourceTree = "<group>"; };
+		1722E9A1190C62F0D7695A35 /* TimerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerEngine.swift; sourceTree = "<group>"; };
+		C105E5C6FF62AAA09EC08330 /* GroupsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupsView.swift; sourceTree = "<group>"; };
+		70DD957AA03EFC4486CA2186 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		F062606943F99910038A8168 /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
+		C728ED3FCA4A95A49D3E6EC4 /* RoutinesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutinesView.swift; sourceTree = "<group>"; };
+		4BB13C7BDC5ECBEEBBA50CE9 /* ScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleView.swift; sourceTree = "<group>"; };
+		A716CAE68384339EC8F4762C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		4F7B48DACC5CAC24A55CF937 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		B02F04DD5AF83DD81385C03D /* library.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = library.json; sourceTree = "<group>"; };
+		5FB7D5B7B857ED6828BD4D0E /* done.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = done.wav; sourceTree = "<group>"; };
+		6BEA1963FB798B7A2D1644E6 /* final.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = final.wav; sourceTree = "<group>"; };
+		06DF8D00DBFC864029F9CBB3 /* finalTick.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = finalTick.wav; sourceTree = "<group>"; };
+		B96061D924B14E7F1977CA16 /* go.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = go.wav; sourceTree = "<group>"; };
+		F8FC4263CC4485D82C6F7BCE /* rest.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = rest.wav; sourceTree = "<group>"; };
+		5BD00DC968E2AE19B8BD0C0B /* start.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = start.wav; sourceTree = "<group>"; };
+		40DAB874AA944DC42A0DF07D /* tick.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = tick.wav; sourceTree = "<group>"; };
+		E9243CCE7D00F64826F543E5 /* warn.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = warn.wav; sourceTree = "<group>"; };
+		42CE4BB90078D442D5AA4FD6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C8298CABD86A38CF86D76779 /* BasicWorkout.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BasicWorkout.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CA318C0924B0AE92CC11F6A2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FCC560C90FFA2A3611D378AB = {
+			isa = PBXGroup;
+			children = (
+				06D362A3C19E5445A6913227 /* BasicWorkout */,
+				8AE1A39A2AF96ECFB6479C3C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8AE1A39A2AF96ECFB6479C3C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C8298CABD86A38CF86D76779 /* BasicWorkout.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		06D362A3C19E5445A6913227 /* BasicWorkout */ = {
+			isa = PBXGroup;
+			children = (
+				4FD2D9C0C3BB7EBA8F27AAA0,
+				D46DB999959746735466204C /* Models */,
+				C6949417E44A1C467AD12BB9 /* Services */,
+				CDCE8422BF05309D1B1DD58F /* Views */,
+				7D5564C4CA8DF29B59200A23 /* Components */,
+				55B94C67BB8F9187970D75A6 /* Resources */,
+			);
+			path = BasicWorkout;
+			sourceTree = "<group>";
+		};
+		D46DB999959746735466204C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				6BE6B940B5A3F21D40A94056,
+				F2184C96FAA3D7141EA21141,
+				E164742427BF2C14CADB96D7,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C6949417E44A1C467AD12BB9 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FA4E5CBAD5A6745E15E9F21B,
+				908BAB6FD463A19C535F2CEA,
+				A211908136BDEA516ADDD7F1,
+				14C2DE61CFD7AB105A9CA791,
+				1722E9A1190C62F0D7695A35,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CDCE8422BF05309D1B1DD58F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C105E5C6FF62AAA09EC08330,
+				70DD957AA03EFC4486CA2186,
+				F062606943F99910038A8168,
+				C728ED3FCA4A95A49D3E6EC4,
+				4BB13C7BDC5ECBEEBBA50CE9,
+				A716CAE68384339EC8F4762C,
+				4F7B48DACC5CAC24A55CF937,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7D5564C4CA8DF29B59200A23 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				6DDBCE8FAE89BDCE768071FC,
+				0A9B3D4DF118CED2F5E05946,
+				8063B429A18885F86245C26B,
+				399F14069A484EEBB73717B3,
+				752C1B3E7DB58C1CEF0D8685,
+				887367A048ADF30D75562310,
+				866B6C9F57E2D7F0748D3FAE,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		55B94C67BB8F9187970D75A6 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B02F04DD5AF83DD81385C03D,
+				5FB7D5B7B857ED6828BD4D0E,
+				6BEA1963FB798B7A2D1644E6,
+				06DF8D00DBFC864029F9CBB3,
+				B96061D924B14E7F1977CA16,
+				F8FC4263CC4485D82C6F7BCE,
+				5BD00DC968E2AE19B8BD0C0B,
+				40DAB874AA944DC42A0DF07D,
+				E9243CCE7D00F64826F543E5,
+				42CE4BB90078D442D5AA4FD6,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F7BE64A0C522BFE23D991728 /* BasicWorkout */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3083E710848A4BA1CCD0FCE3 /* Build configuration list for PBXNativeTarget "BasicWorkout" */;
+			buildPhases = (
+				D3F95B5118F20434FE47DADF /* Sources */,
+				CA318C0924B0AE92CC11F6A2 /* Frameworks */,
+				7F841981712D23F9800D8997 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BasicWorkout;
+			productName = BasicWorkout;
+			productReference = C8298CABD86A38CF86D76779 /* BasicWorkout.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		70E1BBE467B9F69516BC489B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					F7BE64A0C522BFE23D991728 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 2DB5398543C59F1B441AF1B0 /* Build configuration list for PBXProject "BasicWorkout" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FCC560C90FFA2A3611D378AB;
+			productRefGroup = 8AE1A39A2AF96ECFB6479C3C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F7BE64A0C522BFE23D991728 /* BasicWorkout */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7F841981712D23F9800D8997 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8F48144FD2F1BD66083F610 /* library.json in Resources */,
+				608689E10CB94AECFDE0C0B7 /* done.wav in Resources */,
+				8862A8559318185216EC23E0 /* final.wav in Resources */,
+				A6062FEAC078A741D1FA98FD /* finalTick.wav in Resources */,
+				4CAF39502987F0BDD3BD59F8 /* go.wav in Resources */,
+				9F55D3CC421F50F58B3D4C76 /* rest.wav in Resources */,
+				8BB0F49BA934F4484E55AA2C /* start.wav in Resources */,
+				3E4B2D5F887202C38B868B42 /* tick.wav in Resources */,
+				338F7BF73D4A3FDD3E14C8B5 /* warn.wav in Resources */,
+				4C325C46F7570D427A4DEC9E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D3F95B5118F20434FE47DADF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA82A7E3F9BE594D32FFE19B /* BasicWorkoutApp.swift in Sources */,
+				53C6388229B83942951F09F1 /* ExerciseInstructions.swift in Sources */,
+				C70E7F8CDB779FF53270D40F /* ExerciseRow.swift in Sources */,
+				E6A745978513CB1CACD20391 /* FigureView.swift in Sources */,
+				D5D85842FE0180AFED8797DC /* NumberStepper.swift in Sources */,
+				45FCE04E337C5903D76F9094 /* Theme.swift in Sources */,
+				A07D284735CE8C1501120D47 /* VideoList.swift in Sources */,
+				3212B32448410CD63A62A7AB /* YouTubePlayer.swift in Sources */,
+				87CC1B1E133EB57AC4D7A8FD /* DateFormatters.swift in Sources */,
+				16DF7D56DF65874C0F7F0D43 /* Library.swift in Sources */,
+				561E436AA6F4D769B49A6868 /* Models.swift in Sources */,
+				BFBFD9E2EB87D92383B331E2 /* AppStore.swift in Sources */,
+				7A106DF20BAE19D39D2474BB /* CalendarExport.swift in Sources */,
+				3EA6BD5663886E205591035F /* Feedback.swift in Sources */,
+				AEC9AAA3EFA8C343246AAC37 /* Notifier.swift in Sources */,
+				A8AA234BF25DC98D506FBBC0 /* TimerEngine.swift in Sources */,
+				AEF163FD17636201E5974703 /* GroupsView.swift in Sources */,
+				6B95AF94F1FEB15C08F66D6D /* LibraryView.swift in Sources */,
+				7E7B8CE083807B7CCEA5204A /* PlayerView.swift in Sources */,
+				917B0C4F801978A6E70CE0A5 /* RoutinesView.swift in Sources */,
+				33070EC4E0783A06AC47FDDA /* ScheduleView.swift in Sources */,
+				2A30D08BF44A0825D3BDCFE6 /* SettingsView.swift in Sources */,
+				01961FBD668270F980DD32F8 /* TodayView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		570932237784410E4CC2C228 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E52856CCA0E8D04DA6669B03 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DEE2D140E1D280AA5F58347D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1.0.1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Basic Workout";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rpellette.basicworkout;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		CCBC6465388AAD013064E1B0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1.0.1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Basic Workout";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rpellette.basicworkout;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2DB5398543C59F1B441AF1B0 /* Build configuration list for PBXProject "BasicWorkout" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				570932237784410E4CC2C228 /* Debug */,
+				E52856CCA0E8D04DA6669B03 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3083E710848A4BA1CCD0FCE3 /* Build configuration list for PBXNativeTarget "BasicWorkout" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DEE2D140E1D280AA5F58347D /* Debug */,
+				CCBC6465388AAD013064E1B0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 70E1BBE467B9F69516BC489B /* Project object */;
+}
